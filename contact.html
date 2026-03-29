@@ -1,0 +1,204 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact - Gabon Découverte</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <nav class="navbar">
+        <div class="container">
+            <div class="logo">
+                <h1>Gabon Découverte</h1>
+            </div>
+            <ul class="nav-menu">
+                <li><a href="index.html">Accueil</a></li>
+                <li><a href="gabon.html">Le Gabon</a></li>
+                <li><a href="province.html">Ogooué-Ivindo</a></li>
+                <li><a href="cv.html">À propos</a></li>
+                <li><a href="contact.html" class="active">Contact</a></li>
+            </ul>
+            <div class="menu-toggle">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+    </nav>
+
+    <header class="page-header contact-header">
+        <div class="page-header-overlay"></div>
+        <div class="page-header-content">
+            <h1>Contactez-nous</h1>
+            <p>Partagez vos impressions et posez vos questions</p>
+        </div>
+    </header>
+
+    <section class="contact-section">
+        <div class="container">
+            <div class="contact-intro">
+                <h2>Votre avis nous intéresse</h2>
+                <p>
+                    Que vous souhaitiez obtenir plus d'informations sur le Gabon, partager votre expérience
+                    de navigation sur notre site, ou simplement nous faire part de vos commentaires,
+                    nous sommes à votre écoute.
+                </p>
+            </div>
+
+            <div class="form-container">
+                <form id="contactForm" novalidate>
+                    <div class="form-group">
+                        <label for="email">Adresse email <span class="required">*</span></label>
+                        <input
+                            type="email"
+                            id="email"
+                            name="email"
+                            required
+                            placeholder="votre.email@exemple.com"
+                        >
+                        <span class="error-message" id="emailError"></span>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="birthdate">Date de naissance <span class="required">*</span></label>
+                        <input
+                            type="text"
+                            id="birthdate"
+                            name="birthdate"
+                            required
+                            placeholder="jj/mm/aaaa"
+                        >
+                        <span class="error-message" id="birthdateError"></span>
+                        <small class="form-hint">Format attendu : jj/mm/aaaa (ex: 15/03/1990)</small>
+                    </div>
+
+                    <div class="form-group">
+                        <label>Comment avez-vous trouvé la navigation sur le site ? <span class="required">*</span></label>
+                        <div class="radio-group">
+                            <label class="radio-label">
+                                <input type="radio" name="navigation" value="tres_simple" checked>
+                                <span>Très simple</span>
+                            </label>
+                            <label class="radio-label">
+                                <input type="radio" name="navigation" value="correcte">
+                                <span>Correcte</span>
+                            </label>
+                            <label class="radio-label">
+                                <input type="radio" name="navigation" value="compliquee">
+                                <span>Compliquée</span>
+                            </label>
+                        </div>
+                    </div>
+
+                    <div class="form-group">
+                        <label>Quelles sont selon vous les qualités de ce site ? <span class="required">*</span></label>
+                        <div class="checkbox-group">
+                            <label class="checkbox-label">
+                                <input type="checkbox" name="qualities" value="instructif">
+                                <span>Instructif</span>
+                            </label>
+                            <label class="checkbox-label">
+                                <input type="checkbox" name="qualities" value="esthetique">
+                                <span>Esthétique</span>
+                            </label>
+                            <label class="checkbox-label">
+                                <input type="checkbox" name="qualities" value="clair">
+                                <span>Clair</span>
+                            </label>
+                            <label class="checkbox-label">
+                                <input type="checkbox" name="qualities" value="pratique">
+                                <span>Pratique</span>
+                            </label>
+                        </div>
+                        <span class="error-message" id="qualitiesError"></span>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="source">Comment avez-vous découvert ce site ? <span class="required">*</span></label>
+                        <select id="source" name="source" required>
+                            <option value="">-- Sélectionnez une option --</option>
+                            <option value="amis">Par des amis</option>
+                            <option value="presse">Dans la presse</option>
+                            <option value="moteur">Via un moteur de recherche</option>
+                            <option value="autre">Autre</option>
+                        </select>
+                        <span class="error-message" id="sourceError"></span>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="comments">Vos commentaires</label>
+                        <textarea
+                            id="comments"
+                            name="comments"
+                            rows="6"
+                            placeholder="Partagez vos impressions, suggestions ou questions..."
+                        ></textarea>
+                    </div>
+
+                    <div class="form-actions">
+                        <button type="submit" class="btn btn-primary">Envoyer le formulaire</button>
+                        <button type="reset" class="btn btn-secondary">Réinitialiser</button>
+                    </div>
+                </form>
+
+                <div id="successMessage" class="success-message" style="display: none;">
+                    <h3>Merci pour votre message !</h3>
+                    <p>Nous avons bien reçu vos informations et reviendrons vers vous rapidement.</p>
+                </div>
+            </div>
+
+            <div class="contact-info">
+                <h3>Autres moyens de contact</h3>
+                <div class="contact-info-grid">
+                    <div class="contact-info-card">
+                        <div class="contact-info-icon">📧</div>
+                        <h4>Email</h4>
+                        <p>contact@gabon-decouverte.com</p>
+                    </div>
+                    <div class="contact-info-card">
+                        <div class="contact-info-icon">📍</div>
+                        <h4>Adresse</h4>
+                        <p>Libreville, Gabon<br>Afrique Centrale</p>
+                    </div>
+                    <div class="contact-info-card">
+                        <div class="contact-info-icon">🌐</div>
+                        <h4>Réseaux sociaux</h4>
+                        <p>Suivez-nous sur nos plateformes</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>Gabon Découverte</h3>
+                    <p>Votre portail vers la découverte du Gabon et de l'Ogooué-Ivindo</p>
+                </div>
+                <div class="footer-section">
+                    <h4>Navigation</h4>
+                    <ul>
+                        <li><a href="index.html">Accueil</a></li>
+                        <li><a href="gabon.html">Le Gabon</a></li>
+                        <li><a href="province.html">Ogooué-Ivindo</a></li>
+                        <li><a href="contact.html">Contact</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Contact</h4>
+                    <p>Email: contact@gabon-decouverte.com</p>
+                    <p>Libreville, Gabon</p>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 Gabon Découverte. Tous droits réservés.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/script.js"></script>
+</body>
+</html>
